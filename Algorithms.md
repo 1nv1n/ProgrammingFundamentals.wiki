@@ -1,0 +1,1 @@
+In mathematics and computer science, Wikipedia defines an algorithm as an unambiguous specification of how to solve a class of problems.
